@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-11-30T09:26:14-08:00
-modified: 2026-11-30T10:05:38-08:00
+modified: 2026-12-07T09:57:28-08:00
 tags:
   - nyt-cooking
   - mexican-food
@@ -20,3 +20,5 @@ Now that we're back in California, we have no grill. I cooked the steaks on the 
 I can't take credit for the success of this recipe because of how much was actually just store-bought and/or pre-marinated. I did end up making the onion-cilantro mix myself, but the pico and guacamole came from a plastic tub. It tasted great, but it was more of an assembly-line situation. After adding the onion, guac and steak to the quesadilla, I was finished. The steak tasted fantastic. It was incredibly tender and better than anything I got at the carniceria in Austin. AND it was cheaper!
 
 Sorry to HEB, but the ingredients just tasted better sourced from the actual Mexican market. The steak heated up wonderfully the next day. In an ideal world, in a family with smaller stomachs, we would have plenty of leftovers. Unfortunately, we had around 5 portions. I'd love to make this again with homemade salsa and guacamole. In the meantime, I'm thrilled with my results.
+
+_Note 12/07/2026: I bought store-brand queso quesadilla from Vons since I had plenty of leftover tortillas. The store brand wasn't nearly as good and didn't melt as nicely as the one from the Mexican market. The brand from the market was La Chona._
