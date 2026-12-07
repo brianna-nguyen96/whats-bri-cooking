@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-07T10:18:16-08:00
-modified: 2026-12-07T10:38:58-08:00
+modified: 2026-12-07T10:47:24-08:00
 ---
 
 The taxonomy within [[Obsidian]] (and thus, the site) is confusing to me, but I have to remind myself that nothing is fixed. When should I create a tag vs. when do I create a new note and link to it?
