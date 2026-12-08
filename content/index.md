@@ -2,7 +2,7 @@
 publish: true
 title: What's Bri Cooking
 created: 2026-06-21T19:36:32-07:00
-modified: 2026-11-30T10:23:38-08:00
+modified: 2026-12-07T13:37:23-08:00
 ---
 
 welcome to my personal site! notes on completed recipes, travel & general musings.
