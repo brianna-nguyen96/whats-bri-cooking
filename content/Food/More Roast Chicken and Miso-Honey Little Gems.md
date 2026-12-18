@@ -1,8 +1,10 @@
 ---
 publish: true
 created: 2026-12-17T11:28:13-08:00
-modified: 2026-12-17T13:44:37-08:00
+modified: 2026-12-18T13:24:34-08:00
 ---
+
+Recipe from Better at Home by Colu Henry
 
 [Ben Mandelker](https://nbdfancy.substack.com) from [[NBD Fancy]] is my cookbook sage, and when I saw that his favorite cookbook of 2026 (Colu Henry's [Better at Home](https://bookshop.org/p/books/better-at-home-recipes-for-big-nights-in-colu-henry/e660677a942ceef1)) was available on Hoopla, I rushed to borrow it.
 ![[Attachments/IMG_5169-Medium.jpeg|center|363]]
